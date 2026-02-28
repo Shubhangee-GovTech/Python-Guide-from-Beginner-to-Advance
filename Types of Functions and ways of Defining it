@@ -1,2 +1,41 @@
 Types Of Functions 
 The Python as a language is goldmine of various types of functions and multiple ways of defining it.
+First of all a Function is a block of code and it returns values when its called and also helps avoding code repetitions.
+
+1. First and probably the most basic way of defining a function is using "def" Keyword.
+   example be 1: def add(a,b):
+                 return a+b
+   now in the above example we created a function called add the given to arguments /variables a,b
+   then used return so that we get the output which will be addition of a and b values.
+pretty self explanatory >_<
+
+2. Using lambda Function
+   now lambda function takes many numbers of arguments(input parameters) but only one single expression so no multiple lines.
+   It does a strong concise and one time use operations.
+   Example be 2: add= lambda a,b:a+b
+   add again being name of funtion a,b are arguments/parameters and a+b is task.
+
+3. Using Function inside another function aka( Nested Function)
+   Where user can define two functions one being main and other being secondary. Common in decorators
+   Example 3: def outer():
+               def inner():
+               print("I am inside")
+               inner()
+
+4. Function Inside a class
+   Now those who have previously have some experience of programmin may be aware of something called Object Oriented Programming aka(OOPs)
+   basically used for solving real world models where we define a class lets say a car and it will have some function which you already
+   are aware of like driving, honking etc.
+   Example 4: class person:
+              def greet(self):
+               print("hello")
+   greet is a function tried to class person
+5. Functions created by assignment (function as first class object)
+   in python functions are also treated as values not just code that are executed.
+   Example 5: def hello():
+                  print("hi")
+              say_hi = hello # 'say_hi' now holds the 'greet' function
+              hello          # print(say_hi()) # Output: Hello 
+
+Yes this is all that I learned in Function and there creation I have excluded build-in functions which are available to be used in python.
+
